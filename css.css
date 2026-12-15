@@ -1,0 +1,16 @@
+body{
+	font-size: 14px;
+	line-height: 3;
+	color: blue;
+}
+h1{
+	text-align: center;
+}
+img{
+	justify-content: center;
+	align-items: center;
+	height: 500;	
+}
+u{
+	color:black;
+}
